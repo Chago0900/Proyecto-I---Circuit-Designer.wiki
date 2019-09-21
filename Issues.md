@@ -1,0 +1,1 @@
+[Issues](https://github.com/Chago0900/Proyecto-I---Circuit-Designer/issues)
