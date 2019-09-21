@@ -1,0 +1,1 @@
+[Criticalidad](https://github.com/Chago0900/Proyecto-I---Circuit-Designer/projects/2#column-6556310)
